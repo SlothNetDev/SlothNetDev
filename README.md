@@ -13,7 +13,7 @@
 <!--
 ---
 
-## 🦥 Meet the Code Sloth
+##  Meet the Code Sloth
 
 ```csharp
 public class SlothNetDev : IJuniorDeveloper
@@ -21,14 +21,14 @@ public class SlothNetDev : IJuniorDeveloper
     public PersonalInfo About { get; set; } = new()
     {
         CodeName = "SlothNetDev",
-        Location = "📍 Philippines 🇵🇭",
+        Location = " Philippines 🇵🇭",
         Motto = "Slow and steady wins the code race",
         CurrentLevel = "Junior .NET Developer (Climbing the tree!)"
     };
 
     public string[] TechStack { get; set; } = 
     {
-        "C# (My main language love ❤️)",
+        "C# (My main language love )",
         ".NET Core/Framework (Getting stronger)",
         "SQL Server (Database whisperer in training)",
         "REST APIs (RESTing easy... well, learning!)",
@@ -50,14 +50,14 @@ public class SlothNetDev : IJuniorDeveloper
     };
 
     public bool IsReadyToCode() => CoffeeLevel > 2 && Motivation == "High";
-    public string GetCurrentMood() => "Excited to learn something new today! 🌟";
+    public string GetCurrentMood() => "Excited to learn something new today! ";
 }
 ```
 
 
 ---
 
-## 🌐 Connect with This Coding Sloth
+##  Connect with This Coding Sloth
 
 <div align="center">
 
@@ -75,25 +75,25 @@ public class SlothNetDev : IJuniorDeveloper
 
 ---
 
-## 🛠️ My Ever-Growing Developer Arsenal
+##  My Ever-Growing Developer Arsenal
 
 <div align="center">
 
-### 💪 Battle-Tested Skills
+###  Battle-Tested Skills
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
-### 🌱 Currently Mastering
+### Currently Mastering
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=nuget&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0089D0?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 🔧 My Coding Weapons
+###  My Coding Weapons
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
@@ -108,7 +108,7 @@ public class SlothNetDev : IJuniorDeveloper
 
 ---
 
-## 🚀 Projects That Make Me Proud
+##  Projects That Make Me Proud
 
 <div align="center">
 
@@ -161,7 +161,7 @@ public class SlothNetDev : IJuniorDeveloper
 
 ---
 
-## 🏆 Achievement Badges Unlocked
+##  Achievement Badges Unlocked
 
 <div align="center">
   <img width="800" src="https://github-profile-trophy.vercel.app/?username=SlothNetDev&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&row=2&column=4" alt="GitHub Trophies" />
@@ -169,7 +169,7 @@ public class SlothNetDev : IJuniorDeveloper
 
 <div align="center">
 
-### 🎯 2024 Growth Milestones
+###  2024 Growth Milestones
 ![](https://progress-bar.dev/90/?title=C%23%20Fundamentals%20Mastery&width=450&color=239120&suffix=%20Complete)
 ![](https://progress-bar.dev/75/?title=REST%20API%20Development&width=450&color=512BD4&suffix=%20Progressing)
 ![](https://progress-bar.dev/60/?title=Entity%20Framework%20Mastery&width=450&color=0078d4&suffix=%20Learning)
@@ -181,7 +181,7 @@ public class SlothNetDev : IJuniorDeveloper
 
 ---
 
-## 📈 My Developer Growth Journey
+##  My Developer Growth Journey
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SlothNetDev&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution Graph" />
@@ -189,24 +189,24 @@ public class SlothNetDev : IJuniorDeveloper
 
 ---
 
-## 💡 Daily Dose of Developer Wisdom
+##  Daily Dose of Developer Wisdom
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20difference%20between%20my%20past%20and%20present%20code%20will%20always%20be%20a%20reflection%20of%20my%20growth&author=Code%20Sloth%20Philosophy" alt="Quote" />
 </div>
 
-## 📚 My Learning Arsenal & Current Focus
+##  My Learning Arsenal & Current Focus
 
 <div align="center">
 
-### 🔥 This Month's Deep Dive
+###  This Month's Deep Dive
 - **Entity Framework Core** - Advanced relationships and performance optimization
 - **Clean Architecture** - Building maintainable and testable applications  
 - **Azure Services** - App Service, SQL Database, and Key Vault integration
 - **Unit Testing** - xUnit, Moq, and TDD practices
 - **Docker** - Containerizing .NET applications
 
-### 📺 My Go-To Learning Resources
+###  My Go-To Learning Resources
 | Resource | What I Love About It |
 |:---------|:-------------------|
 | **Tim Corey** | Clear explanations, real-world examples |
@@ -215,7 +215,7 @@ public class SlothNetDev : IJuniorDeveloper
 | **Pluralsight** | Structured learning paths |
 | **GitHub** | Reading other people's code |
 
-### 📖 Currently Reading
+###  Currently Reading
 - 📘 "Clean Code" by Robert C. Martin *(Chapter 8/17)*
 - 📗 "C# in Depth" by Jon Skeet *(My weekend companion)*
 - 📙 "Designing Data-Intensive Applications" *(The future goal)*
